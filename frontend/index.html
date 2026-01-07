@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CausalQ-Heart | Heart Disease Prediction</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-heartbeat"></i>
+                <span>CausalQ-Heart</span>
+            </div>
+            <nav class="nav">
+                <a href="#home" class="active">Home</a>
+                <a href="#predict">Predict</a>
+                <a href="#about">About</a>
+                <a href="#methodology">Methodology</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Patient-Specific Causal Ensemble for <span class="highlight">Heart Disease Prediction</span></h1>
+                <p>A causality-driven, clinically validated framework integrating quantum-inspired optimization with AHA 2024 guidelines for reliable cardiovascular risk assessment.</p>
+                <div class="hero-buttons">
+                    <a href="#predict" class="btn btn-primary">
+                        <i class="fas fa-stethoscope"></i> Start Prediction
+                    </a>
+                    <a href="#methodology" class="btn btn-secondary">
+                        <i class="fas fa-book"></i> Learn More
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="heart-animation">
+                    <i class="fas fa-heart"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-atom"></i>
+                    </div>
+                    <h3>Quantum-Inspired QAOA</h3>
+                    <p>Feature selection based on Average Treatment Effect (ATE) using quantum approximate optimization principles.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3>Causal Forest</h3>
+                    <p>LTN-enhanced causal forest enforcing AHA 2024 procedures as firm limitations throughout learning.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-medical"></i>
+                    </div>
+                    <h3>AHA Compliance</h3>
+                    <p>Full compliance with American Heart Association 2024 guidelines for clinical validity.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Causal Consistency Score</h3>
+                    <p>Novel CCS metric measuring adherence to causal pathways for prediction validation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prediction Section -->
+    <section id="predict" class="prediction-section">
+        <div class="container">
+            <h2 class="section-title">Heart Disease Risk Assessment</h2>
+            <p class="section-subtitle">Enter patient information for comprehensive cardiovascular risk analysis</p>
+            
+            <div class="prediction-container">
+                <form id="prediction-form" class="prediction-form">
+                    <div class="form-grid">
+                        <!-- Demographics -->
+                        <div class="form-group">
+                            <label for="age">
+                                <i class="fas fa-user"></i> Age (years)
+                            </label>
+                            <input type="number" id="age" name="age" min="20" max="100" value="50" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="sex">
+                                <i class="fas fa-venus-mars"></i> Sex
+                            </label>
+                            <select id="sex" name="sex" required>
+                                <option value="1">Male</option>
+                                <option value="0">Female</option>
+                            </select>
+                        </div>
+
+                        <!-- Chest Pain -->
+                        <div class="form-group">
+                            <label for="cp">
+                                <i class="fas fa-lungs"></i> Chest Pain Type
+                            </label>
+                            <select id="cp" name="cp" required>
+                                <option value="0">Typical Angina</option>
+                                <option value="1">Atypical Angina</option>
+                                <option value="2">Non-anginal Pain</option>
+                                <option value="3">Asymptomatic</option>
+                            </select>
+                        </div>
+
+                        <!-- Blood Pressure -->
+                        <div class="form-group">
+                            <label for="trestbps">
+                                <i class="fas fa-tachometer-alt"></i> Resting Blood Pressure (mmHg)
+                            </label>
+                            <input type="number" id="trestbps" name="trestbps" min="80" max="220" value="120" required>
+                        </div>
+
+                        <!-- Cholesterol -->
+                        <div class="form-group">
+                            <label for="cholesterol">
+                                <i class="fas fa-vial"></i> Cholesterol (mg/dL)
+                            </label>
+                            <input type="number" id="cholesterol" name="cholesterol" min="100" max="600" value="200" required>
+                        </div>
+
+                        <!-- Fasting Blood Sugar -->
+                        <div class="form-group">
+                            <label for="fbs">
+                                <i class="fas fa-tint"></i> Fasting Blood Sugar > 120 mg/dL
+                            </label>
+                            <select id="fbs" name="fbs" required>
+                                <option value="0">No</option>
+                                <option value="1">Yes</option>
+                            </select>
+                        </div>
+
+                        <!-- Resting ECG -->
+                        <div class="form-group">
+                            <label for="restecg">
+                                <i class="fas fa-wave-square"></i> Resting ECG Results
+                            </label>
+                            <select id="restecg" name="restecg" required>
+                                <option value="0">Normal</option>
+                                <option value="1">ST-T Wave Abnormality</option>
+                                <option value="2">Left Ventricular Hypertrophy</option>
+                            </select>
+                        </div>
+
+                        <!-- Max Heart Rate -->
+                        <div class="form-group">
+                            <label for="thalach">
+                                <i class="fas fa-heartbeat"></i> Max Heart Rate Achieved
+                            </label>
+                            <input type="number" id="thalach" name="thalach" min="60" max="220" value="150" required>
+                        </div>
+
+                        <!-- Exercise Angina -->
+                        <div class="form-group">
+                            <label for="exang">
+                                <i class="fas fa-running"></i> Exercise Induced Angina
+                            </label>
+                            <select id="exang" name="exang" required>
+                                <option value="0">No</option>
+                                <option value="1">Yes</option>
+                            </select>
+                        </div>
+
+                        <!-- ST Depression -->
+                        <div class="form-group">
+                            <label for="oldpeak">
+                                <i class="fas fa-chart-area"></i> ST Depression (oldpeak)
+                            </label>
+                            <input type="number" id="oldpeak" name="oldpeak" min="0" max="7" step="0.1" value="0" required>
+                        </div>
+
+                        <!-- Slope -->
+                        <div class="form-group">
+                            <label for="slope">
+                                <i class="fas fa-mountain"></i> ST Slope
+                            </label>
+                            <select id="slope" name="slope" required>
+                                <option value="0">Upsloping</option>
+                                <option value="1">Flat</option>
+                                <option value="2">Downsloping</option>
+                            </select>
+                        </div>
+
+                        <!-- Number of Vessels -->
+                        <div class="form-group">
+                            <label for="ca">
+                                <i class="fas fa-code-branch"></i> Major Vessels Colored (0-3)
+                            </label>
+                            <input type="number" id="ca" name="ca" min="0" max="3" value="0" required>
+                        </div>
+
+                        <!-- Thalassemia -->
+                        <div class="form-group">
+                            <label for="thal">
+                                <i class="fas fa-dna"></i> Thalassemia
+                            </label>
+                            <select id="thal" name="thal" required>
+                                <option value="0">Normal</option>
+                                <option value="1">Fixed Defect</option>
+                                <option value="2">Normal</option>
+                                <option value="3">Reversible Defect</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large">
+                        <i class="fas fa-search-plus"></i> Analyze Risk
+                    </button>
+                </form>
+
+                <!-- Results Section -->
+                <div id="results" class="results-container" style="display: none;">
+                    <div class="results-header">
+                        <h3><i class="fas fa-clipboard-check"></i> Analysis Results</h3>
+                    </div>
+                    
+                    <!-- Risk Score -->
+                    <div class="risk-score-container">
+                        <div class="risk-gauge">
+                            <div class="gauge-fill" id="gauge-fill"></div>
+                            <div class="gauge-center">
+                                <span class="risk-percentage" id="risk-percentage">0%</span>
+                                <span class="risk-label">Risk Score</span>
+                            </div>
+                        </div>
+                        <div class="risk-category" id="risk-category">
+                            <span class="category-badge">Low Risk</span>
+                        </div>
+                    </div>
+
+                    <!-- Causal Drivers -->
+                    <div class="results-section">
+                        <h4><i class="fas fa-project-diagram"></i> Causal Drivers</h4>
+                        <div id="causal-drivers" class="drivers-list"></div>
+                    </div>
+
+                    <!-- CCS Score -->
+                    <div class="results-section">
+                        <h4><i class="fas fa-check-circle"></i> Causal Consistency Score (CCS)</h4>
+                        <div id="ccs-score" class="ccs-container"></div>
+                    </div>
+
+                    <!-- AHA Compliance -->
+                    <div class="results-section">
+                        <h4><i class="fas fa-clipboard-list"></i> AHA Guidelines Compliance</h4>
+                        <div id="aha-compliance" class="compliance-container"></div>
+                    </div>
+
+                    <!-- Recommendations -->
+                    <div class="results-section">
+                        <h4><i class="fas fa-prescription"></i> Treatment Recommendations</h4>
+                        <div id="recommendations" class="recommendations-list"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology Section -->
+    <section id="methodology" class="methodology-section">
+        <div class="container">
+            <h2 class="section-title">Methodology</h2>
+            <div class="methodology-content">
+                <div class="methodology-diagram">
+                    <div class="diagram-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>QAOA Feature Selection</h4>
+                            <p>Quantum-inspired optimization selects features based on Average Treatment Effect (ATE)</p>
+                        </div>
+                    </div>
+                    <div class="diagram-arrow"><i class="fas fa-arrow-right"></i></div>
+                    <div class="diagram-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>LTN Causal Forest</h4>
+                            <p>Logic Tensor Network enforces AHA guidelines as constraints</p>
+                        </div>
+                    </div>
+                    <div class="diagram-arrow"><i class="fas fa-arrow-right"></i></div>
+                    <div class="diagram-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>Patient-Specific Ensemble</h4>
+                            <p>Dynamic model weighting based on individual causal drivers</p>
+                        </div>
+                    </div>
+                    <div class="diagram-arrow"><i class="fas fa-arrow-right"></i></div>
+                    <div class="diagram-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h4>CCS Validation</h4>
+                            <p>Causal Consistency Score ensures clinical validity</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About the Project</h2>
+            <div class="about-content">
+                <div class="about-card">
+                    <h3>Project Details</h3>
+                    <ul class="about-list">
+                        <li><strong>Title:</strong> CausalQ-Heart: A Patient-Specific Causal Ensemble for Clinically Valid Heart Disease Prediction</li>
+                        <li><strong>Student:</strong> SHAIK JOHNNY (24102D020069)</li>
+                        <li><strong>Guide:</strong> Dr. Aaquib Hussain Ganai</li>
+                        <li><strong>Mentor:</strong> Ms. P. Neeraja</li>
+                        <li><strong>Coordinator:</strong> Dr. P. Baby Maruthi</li>
+                        <li><strong>Institution:</strong> Mohan Babu University, Department of Computer Applications</li>
+                        <li><strong>Academic Year:</strong> 2025-2026</li>
+                    </ul>
+                </div>
+                <div class="about-card">
+                    <h3>Technology Stack</h3>
+                    <div class="tech-stack">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">Flask</span>
+                        <span class="tech-badge">Scikit-learn</span>
+                        <span class="tech-badge">NumPy</span>
+                        <span class="tech-badge">QAOA</span>
+                        <span class="tech-badge">LTN</span>
+                        <span class="tech-badge">HTML5</span>
+                        <span class="tech-badge">CSS3</span>
+                        <span class="tech-badge">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-heartbeat"></i>
+                    <span>CausalQ-Heart</span>
+                </div>
+                <p>© 2025 Mohan Babu University. Department of Computer Applications.</p>
+                <p>MCA Project by SHAIK JOHNNY under the guidance of Dr. Aaquib Hussain Ganai</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Loading Overlay -->
+    <div id="loading-overlay" class="loading-overlay" style="display: none;">
+        <div class="loading-spinner">
+            <i class="fas fa-heart fa-beat"></i>
+            <p>Analyzing...</p>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
